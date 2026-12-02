@@ -1,0 +1,21 @@
+{
+ "corpus": "ar/buenos-aires/tandil/acts",
+ "path": "argentina/buenos-aires/tandil/acts",
+ "acts": 251,
+ "future_branch": "futuro",
+ "publisher": "Boletín Oficial Municipal de Tandil (SIBOM)",
+ "name": "Tandil",
+ "code": "AR-B-TANDIL",
+ "language": "es",
+ "coverage": "251 acts, 251 dated versions from 2019-12-28 to 2026-10-23; each act as enacted, later changes not applied",
+ "history": "as-enacted",
+ "history_from": "2019-12-28",
+ "record_to": "2026-11-05",
+ "checked_on": "2026-11-05",
+ "record_note": "Publisher: Boletín Oficial Municipal de Tandil (SIBOM).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(í|i)?(culo|\\.)? ?{n}([^0-9]|$)"
+ }
+}
