@@ -1,7 +1,7 @@
 {
 "layout": "<kind>/<year>/<number>",
 "since": "2026-11-11",
-"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. Ids not placed by the rule keep their folder.",
+"note": "Act folders before the layout move were named by the act id (slug); paths maps each id to its folder. \"place\" gives a new act its folder; an act no rule places is held.",
 "paths": {
 "ordenanza-16607-2019": "ordenanza/2019/16607",
 "ordenanza-16609-2019": "ordenanza/2019/16609",
@@ -253,6 +253,42 @@
 "ordenanza-19468-2026": "ordenanza/2026/19468",
 "ordenanza-19473-2026": "ordenanza/2026/19473",
 "ordenanza-19481-2026": "ordenanza/2026/19481",
-"ordenanza-19491-2026": "ordenanza/2026/19491"
-}
+"ordenanza-19491-2026": "ordenanza/2026/19491",
+"ordenanza-19501-2026": "ordenanza/2026/19501",
+"ordenanza-19513-2026": "ordenanza/2026/19513"
+},
+"place": [
+[
+"(ordenanza|decreto|resolucion|decreto-ley)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)",
+"\\1/\\3/\\2"
+],
+[
+"(ordenanza|decreto|resolucion|decreto-ley)-(\\d[0-9a-z]*)-(1[6-9]\\d\\d|20[0-2]\\d)-(.+)",
+"\\1/\\3/\\2-\\4"
+],
+{
+"id": "(ordenanza|ley|decreto|decreto-ley)-([0-9a-z-]+)",
+"trailers": {
+"Published": "(?P<year>\\d{4})-.*"
+},
+"to": "\\1/\\g<year>/\\2"
+},
+{
+"id": "(ordenanza|ley|decreto|decreto-ley)-([0-9a-z-]+)",
+"trailers": {
+"In-force": "(?P<year>\\d{4})-.*"
+},
+"to": "\\1/\\g<year>/\\2"
+},
+[
+"(constitu\\w*|konstitu\\w*|verfassung|grundgesetz|lei-organica|ustava|ustav)(-.*)?",
+"constitution/\\g<0>"
+],
+[
+"(cod|kodeks|kodeksi|kodik|kod|codice|code|kodex)[a-z]*-.+",
+"code/\\g<0>"
+]
+],
+"unplaced": "hold",
+"extended": "2026-12-29"
 }
